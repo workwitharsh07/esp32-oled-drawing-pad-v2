@@ -58,7 +58,7 @@ Install the following libraries using the **Arduino IDE Library Manager**:
 - Adafruit GFX
 - Adafruit SSD1306
 
-The ESP32 uses its built-in Wi-Fi functionality and `WebServer` library to host the drawing interface. :contentReference[oaicite:3]{index=3}
+The ESP32 uses its built-in Wi-Fi functionality and `WebServer` library to host the drawing interface.
 
 ---
 
@@ -66,7 +66,7 @@ The ESP32 uses its built-in Wi-Fi functionality and `WebServer` library to host 
 
 1. Download or clone this repository.
 2. Open the project in Arduino IDE.
-3. Open the main `.ino` file.
+3. Open the main `oled-pad-v2.ino` file.
 4. Enter your Wi-Fi network name and password in the Wi-Fi configuration section.
 5. Install the required libraries.
 6. Connect the SSD1306 OLED according to the wiring diagram.
@@ -79,7 +79,7 @@ The ESP32 uses its built-in Wi-Fi functionality and `WebServer` library to host 
 13. Open the IP address in a web browser.
 14. Start drawing on the web-based drawing pad.
 
-The ESP32 starts a web server on port 80 and prints its local IP address after connecting to Wi-Fi. :contentReference[oaicite:4]{index=4} :contentReference[oaicite:5]{index=5}
+The ESP32 starts a web server on port 80 and prints its local IP address after connecting to Wi-Fi.
 
 ---
 
@@ -90,8 +90,7 @@ The project provides a browser-based drawing canvas where you can draw using:
 - 🖱️ Mouse
 - 📱 Touchscreen
 
-The canvas records the drawing strokes and sends them for handwriting recognition. :contentReference[oaicite:6]{index=6}
-
+The canvas records the drawing strokes and sends them for handwriting recognition.
 ---
 
 ## 🤖 Recognition
@@ -123,8 +122,7 @@ FOLLOW
 SHARE
 ```
 
-The recognized result is then sent to the ESP32 and displayed on the OLED. :contentReference[oaicite:7]{index=7} :contentReference[oaicite:8]{index=8}
-
+The recognized result is then sent to the ESP32 and displayed on the OLED.
 ---
 
 ## 📺 OLED Output
@@ -139,15 +137,14 @@ The ESP32 displays different types of recognized results differently:
 - 💬 **LIKE / FOLLOW / SHARE** → Centered text
 - 🔤 **Letters and numbers** → Large centered characters
 
-The OLED uses an I²C address of **0x3C**, with SDA on GPIO 21 and SCL on GPIO 22. :contentReference[oaicite:9]{index=9} :contentReference[oaicite:10]{index=10}
-
+The OLED uses an I²C address of **0x3C**, with SDA on GPIO 21 and SCL on GPIO 22.
 ---
 
 ## 🧠 Handwriting Recognition
 
 After drawing, the ESP32's web interface sends the captured handwriting data to the Google Input Tools handwriting recognition endpoint.
 
-The recognized candidates are checked against the supported characters, shapes, and words before being sent to the OLED. :contentReference[oaicite:11]{index=11}
+The recognized candidates are checked against the supported characters, shapes, and words before being sent to the OLED. 
 
 > **Note:** Handwriting recognition requires an active internet connection.
 
@@ -161,8 +158,7 @@ Use the **Erase Board** button to:
 - Reset the OLED preview
 - Clear the OLED display
 
-The web interface sends a `/clear` request to the ESP32 to clear the physical OLED. :contentReference[oaicite:12]{index=12}
-
+The web interface sends a `/clear` request to the ESP32 to clear the physical OLED.
 ---
 
 ## ⚙️ Customization
@@ -179,7 +175,7 @@ You can customize:
 - OLED output behavior
 - Wi-Fi configuration
 
-The supported recognition outputs are defined directly in the web interface code. :contentReference[oaicite:13]{index=13}
+The supported recognition outputs are defined directly in the web interface code.
 
 ---
 
