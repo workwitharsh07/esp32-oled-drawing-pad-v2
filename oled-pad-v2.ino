@@ -1,36 +1,3 @@
-/*
- * =============================================================================
- * Project    : AI ESP32 OLED Drawing Pad
- * Repository : esp32-oled-drawing-pad-v2
- * Version    : 1.0.0
- * Author     : LifeTronix
- * License    : MIT License
- * =============================================================================
- *
- * A Wi-Fi powered ESP32 drawing pad with a web-based canvas, handwriting
- * recognition, shape detection, and real-time output on a 128×64 SSD1306 OLED.
- *
- * Hardware:
- * • ESP32 Development Board
- * • SSD1306 128×64 OLED Display (I2C)
- *
- * Wiring:
- * VCC → 3.3V
- * GND → GND
- * SDA → GPIO 21
- * SCL → GPIO 22
- *
- * Libraries:
- * • Adafruit GFX
- * • Adafruit SSD1306
- *
- * GitHub:
- * https://github.com/workwitharsh07/esp32-oled-drawing-pad-v2
- *
- * =============================================================================
- */
-
-
 #include <WiFi.h>
 #include <WebServer.h>
 #include <Wire.h>
